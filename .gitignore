@@ -1,0 +1,7 @@
+target/
+.lein-failures
+.nrepl-port
+checkouts/
+bin/
+maven-repository/
+
